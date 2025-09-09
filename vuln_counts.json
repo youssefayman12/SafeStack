@@ -1,0 +1,16 @@
+{
+  "images": {
+    "my-frontend": {
+      "high": 0
+    },
+    "my-backend": {
+      "high": 9
+    },
+    "mysql": {
+      "high": 33
+    },
+    "redis": {
+      "high": 7
+    }
+  }
+}
